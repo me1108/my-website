@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мой сайт</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #2196f3, #21cbf3);
+    color: #333;
+}
+
+header {
+    padding: 30px 20px;
+    text-align: center;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    background: rgba(0,0,0,0.2);
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    animation: fadeIn 1s;
+}
+
+button {
+    padding: 12px 25px;
+    background: #2196f3;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1976d2;
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    color: white;
+    padding: 15px;
+    opacity: 0.9;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.links a {
+    display: block;
+    background: #2196f3;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 8px 0;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    background: #1976d2;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🚀 Мой сайт</h1>
+    <p>Создан и улучшен с телефона</p>
+</header>
+
+<nav>
+    <a href="#about">Обо мне</a>
+    <a href="#skills">Навыки</a>
+    <a href="#links">Ссылки</a>
+</nav>
+
+<main>
+
+<div class="card" id="about">
+    <h2>👤 Обо мне</h2>
+    <p>Я начинающий веб-разработчик и учусь создавать сайты прямо с телефона.</p>
+</div>
+
+<div class="card" id="skills">
+    <h2>🛠 Что я изучаю</h2>
+    <ul>
+        <li>HTML — структура сайта</li>
+        <li>CSS — дизайн</li>
+        <li>Скоро JavaScript 😉</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>🔥 Действие</h2>
+    <button onclick="alert('Сайт работает! Ты молодец 💪')">
+        Проверить сайт
+    </button>
+</div>
+
+<div class="card" id="links">
+    <h2>📚 Ссылки на обучение программированию</h2>
+    <div class="links">
+        <a href="https://www.w3schools.com" target="_blank">W3Schools — HTML, CSS, JS</a>
+        <a href="https://www.codecademy.com" target="_blank">Codecademy — интерактивное обучение</a>
+        <a href="https://www.freecodecamp.org" target="_blank">FreeCodeCamp — полный курс веб-разработки</a>
+        <a href="https://developer.mozilla.org" target="_blank">MDN — справочник для разработчиков</a>
+    </div>
+</div>
+
+</main>
+
+<footer>
+    <p>© 2026 | Мой первый сайт</p>
+</footer>
+
+</body>
+</html>
